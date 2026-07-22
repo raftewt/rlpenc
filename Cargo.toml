@@ -1,0 +1,12 @@
+[package]
+name = "rlpenc"
+version = "0.1.0"
+edition = "2021"
+authors = ["raftewt"]
+description = "RLP encoder for nested hex byte arrays"
+
+[lib]
+name = "rlp_encoder"
+path = "src/lib.rs"
+
+[dependencies]
